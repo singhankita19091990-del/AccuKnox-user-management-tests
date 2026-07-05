@@ -1,0 +1,12 @@
+{
+  "name": "accuknox-playwright",
+  "version": "1.0.0",
+  "description": "AccuKnox QA Trainee Assignment",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.61.1"
+  }
+}
