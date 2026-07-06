@@ -42,8 +42,8 @@ test.beforeAll(async ({ browser }) => {
   testEmployeeId = pimPage.employeeId;
   
   console.log('========================================');
-  console.log('✅ Employee Name: ' + testEmployeeName);
-  console.log('✅ Employee ID: ' + testEmployeeId);
+  console.log('Employee Name: ' + testEmployeeName);
+  console.log('Employee ID: ' + testEmployeeId);
   console.log('========================================');
   
   await page.close();
